@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "mermaidmod",
+  "version": "1.0.0",
+  "name": "Mermaid Mod",
+  "description": "Adds a Mermaid mob with 5 tail variants, fast water movement, raw fish taming and fish-like land suffocation.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.mermaidmod.MermaidMod"
+    ],
+    "client": [
+      "com.example.mermaidmod.client.MermaidModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
